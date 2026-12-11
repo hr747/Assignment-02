@@ -1,0 +1,5 @@
+body { background: #f4f6fb; }
+.drink-card { transition: transform .15s, box-shadow .15s; }
+.drink-card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.12); }
+.drink-thumb { height: 180px; object-fit: cover; }
+.group-box { position: sticky; top: 16px; }
